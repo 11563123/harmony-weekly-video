@@ -1,0 +1,6 @@
+node_modules/
+out/
+public/voice/
+src/audio.json
+.DS_Store
+*.log

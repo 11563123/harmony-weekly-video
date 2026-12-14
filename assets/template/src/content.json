@@ -1,0 +1,173 @@
+{
+  "brand": "Harmony OS Weekly",
+  "date": "12.07",
+  "header": "鸿蒙生态一周速览",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "+22%",
+  "scenes": [
+    {
+      "id": "s01",
+      "lead": 0,
+      "tail": 6,
+      "vo": "鸿蒙生态一周速览，一分钟讲完。",
+      "spec": {
+        "kind": "hero",
+        "kicker": "Harmony OS Weekly · 12.07",
+        "lines": ["鸿蒙生态", "一周速览"],
+        "sub": "一分钟讲完",
+        "band": "Harmony OS Weekly"
+      }
+    },
+    {
+      "id": "s02",
+      "lead": 3,
+      "tail": 3,
+      "vo": "先看本周要闻。",
+      "spec": {
+        "kind": "chapter",
+        "num": "01",
+        "title": "本周要闻",
+        "sub": "THIS WEEK",
+        "accent": "blue",
+        "marquee": "华为鸿蒙"
+      }
+    },
+    {
+      "id": "s03",
+      "lead": 4,
+      "tail": 4,
+      "page": "01 / 06",
+      "vo": "鸿蒙终端设备破一亿，金融头部应用超1200款，机构共创融进全场景、AI和安全。",
+      "spec": {
+        "kind": "stats",
+        "kicker": "01 / 本周要闻",
+        "primary": { "text": "1亿", "label": "鸿蒙终端设备", "circle": true },
+        "secondary": { "to": 1200, "suffix": "+", "label": "金融行业头部应用（款）" },
+        "chips": ["全场景", "AI", "安全"],
+        "caption": "机构共创，服务融进系统级能力"
+      }
+    },
+    {
+      "id": "s04",
+      "lead": 4,
+      "tail": 4,
+      "page": "02 / 06",
+      "vo": "首款鸿蒙小折叠电脑MateBook Fold S发布，Live小方屏加折叠定制，办公到游戏都顺手。",
+      "spec": {
+        "kind": "product",
+        "kicker": "02 / 鸿蒙电脑",
+        "eyebrow": "首款鸿蒙小折叠电脑",
+        "title": "MateBook Fold S",
+        "tags": ["办公", "编程", "影音游戏"],
+        "badge": "Live 小方屏 · 折叠深度定制",
+        "visual": "fold"
+      }
+    },
+    {
+      "id": "s05",
+      "lead": 4,
+      "tail": 4,
+      "page": "03 / 06",
+      "vo": "鸿蒙版腾讯会议大版本更新，协作、AI、音视频齐升级，全流程重打磨，录音、AI纪要、降噪都优化。",
+      "spec": {
+        "kind": "phases",
+        "kicker": "03 / 应用更新",
+        "title": "腾讯会议",
+        "badge": "大版本更新",
+        "chips": ["协作", "AI", "音视频"],
+        "phases": ["会前", "会中", "会后"],
+        "tags": ["录音", "AI 纪要", "降噪"],
+        "caption": "全流程重打磨，细节都在往更好用上走"
+      }
+    },
+    {
+      "id": "s06",
+      "lead": 3,
+      "tail": 3,
+      "vo": "再看应用市场这周的编辑推荐。",
+      "spec": {
+        "kind": "chapter",
+        "num": "02",
+        "title": "编辑推荐",
+        "sub": "APPGALLERY PICKS",
+        "small": "AppGallery",
+        "accent": "amber",
+        "marquee": "华为鸿蒙"
+      }
+    },
+    {
+      "id": "s07",
+      "lead": 4,
+      "tail": 4,
+      "page": "04 / 06",
+      "vo": "12月7号冰雪那达慕免票，小卡健康、木鸟民宿、两步路、AR星座吃住行玩全包。",
+      "spec": {
+        "kind": "cards",
+        "kicker": "编辑推荐 / 时下热门",
+        "title": "冰雪那达慕",
+        "stamp": "12.07 免票",
+        "meta": "牙克石凤凰山",
+        "band": "ICE FESTIVAL",
+        "underline": true,
+        "cards": [
+          { "name": "小卡健康", "desc": "吃 · 拍照算热量" },
+          { "name": "木鸟民宿", "desc": "住 · 订推窗见雪" },
+          { "name": "两步路", "desc": "行 · 离线导航" },
+          { "name": "AR星座", "desc": "玩 · 对准星河" }
+        ],
+        "caption": "四款 App，吃住行玩全包"
+      }
+    },
+    {
+      "id": "s08",
+      "lead": 4,
+      "tail": 4,
+      "page": "05 / 06",
+      "vo": "逛前海博物馆，豆包当讲解员，V2Fun变出3D模型，醒图定格橘子海。",
+      "spec": {
+        "kind": "rows",
+        "kicker": "编辑推荐 / 值得一看",
+        "title": "前海博物馆",
+        "sub": "让 App 当你的逛馆搭子",
+        "rows": [
+          { "left": "豆包", "right": "视频通话 · 随身讲解员" },
+          { "left": "V2Fun", "right": "潮玩盲盒 · 3D 微缩模型" },
+          { "left": "醒图", "right": "落日增色 · 定格橘子海" }
+        ]
+      }
+    },
+    {
+      "id": "s09",
+      "lead": 4,
+      "tail": 4,
+      "page": "06 / 06",
+      "vo": "Token见底？淘宝比价下单，灵光盯消耗，智谱清言省额度。",
+      "spec": {
+        "kind": "rows",
+        "kicker": "编辑推荐 / 指南",
+        "title": "Token",
+        "scramble": true,
+        "sub": "见底？",
+        "chips": ["买得对", "省着用", "自动盯"],
+        "rows": [
+          { "left": "淘宝", "right": "搜 Token · 比价下单" },
+          { "left": "灵光", "right": "智能哨兵 · 盯消耗" },
+          { "left": "智谱清言", "right": "提示词工程师 · 省额度" }
+        ]
+      }
+    },
+    {
+      "id": "s10",
+      "lead": 4,
+      "tail": 22,
+      "page": "07 / 07",
+      "vo": "设备破亿、应用上新，鸿蒙的关键词越来越具体。下周继续。",
+      "spec": {
+        "kind": "outro",
+        "lead": "设备破亿 · 应用上新",
+        "lines": ["鸿蒙的关键词", "越来越具体"],
+        "card": { "label": "NEXT", "text": "下周继续" }
+      }
+    }
+  ]
+}

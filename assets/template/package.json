@@ -1,0 +1,29 @@
+{
+  "name": "harmony-weekly-video",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "tts": "node scripts/tts.mjs",
+    "audio": "node scripts/gen-audio.mjs",
+    "voice": "node scripts/voice-file.mjs",
+    "render": "remotion render HarmonyWeekly out/video-raw.mp4 --codec=h264 --crf=18",
+    "master": "node scripts/master.mjs",
+    "audit": "node scripts/audit.mjs",
+    "build": "npm run tts && npm run audio && npm run render && npm run master",
+    "studio": "remotion studio"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "gsap": "^3.15.1",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "remotion": "4.0.548",
+    "roughjs": "^4.6.6"
+  },
+  "devDependencies": {
+    "@types/react": "19.0.0",
+    "@types/react-dom": "19.0.0",
+    "msedge-tts": "2.1.1",
+    "typescript": "5.6.3"
+  }
+}

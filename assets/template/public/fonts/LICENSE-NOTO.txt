@@ -1,0 +1,17 @@
+Noto Sans SC
+============
+
+本目录下的三个字体文件（NotoSansSC-Regular/Medium/Bold.otf）来自 Google Noto 字体家族，
+版权所有 Google LLC，以 SIL Open Font License 1.1 发布。
+
+They are distributed here only to make offline rendering work out of the box
+(no font download at render time). If you redistribute this project, keep this
+notice together with the font files.
+
+License: SIL Open Font License 1.1 — https://scripts.sil.org/OFL
+Copyright: Copyright 2014-2021 Adobe (http://www.adobe.com/), Google Inc.
+
+OFL 要点：
+- 允许自由使用、修改、再分发，包括商用
+- 若修改字体本身并再分发，需沿用 OFL 并不得使用保留字体名（Noto）
+- 单独分发本项目的代码时，可自行删除这些字体并改用系统字体
